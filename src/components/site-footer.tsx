@@ -1,0 +1,49 @@
+import { Link } from "@tanstack/react-router";
+import { ArrowUpRight } from "lucide-react";
+
+export function SiteFooter() {
+  return (
+    <footer className="print-hidden border-t border-panel-line bg-panel text-panel-foreground">
+      <div className="mx-auto max-w-7xl px-5 py-12 sm:px-8 lg:py-16">
+        <div className="grid gap-10 md:grid-cols-[1.3fr_0.7fr_1fr]">
+          <div>
+            <div className="flex items-center gap-3">
+              <span className="flex size-10 items-center justify-center rounded-xl bg-signal font-mono text-sm font-semibold text-signal-foreground">
+                HS
+              </span>
+              <p className="font-bold">Hrishikesh Shewalkar</p>
+            </div>
+            <p className="mt-5 max-w-sm text-sm leading-7 text-panel-muted">
+              Assistant Manager focused on test automation, quality engineering, and confident enterprise releases.
+            </p>
+          </div>
+          <div>
+            <p className="eyebrow text-panel-muted">Explore</p>
+            <div className="mt-5 grid gap-3 text-sm">
+              <Link to="/about" className="transition-colors hover:text-signal">About</Link>
+              <Link to="/skills" className="transition-colors hover:text-signal">Skills</Link>
+              <Link to="/experience" className="transition-colors hover:text-signal">Experience</Link>
+              <Link to="/international-experience" className="transition-colors hover:text-signal">International experience</Link>
+            </div>
+          </div>
+          <div className="md:justify-self-end">
+            <p className="eyebrow text-panel-muted">Professional profile</p>
+            <p className="mt-5 max-w-xs text-sm leading-7 text-panel-muted">
+              Review my experience or use the print-friendly resume for your recruitment process.
+            </p>
+            <Link
+              to="/resume"
+              className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-signal transition-opacity hover:opacity-80"
+            >
+              View resume <ArrowUpRight className="size-4" aria-hidden="true" />
+            </Link>
+          </div>
+        </div>
+        <div className="mt-12 flex flex-col gap-3 border-t border-panel-line pt-6 text-xs text-panel-muted sm:flex-row sm:items-center sm:justify-between">
+          <p>© 2026 Hrishikesh Shewalkar. All rights reserved.</p>
+          <p className="font-mono uppercase tracking-wider">Test Automation · Quality Engineering · PLM</p>
+        </div>
+      </div>
+    </footer>
+  );
+}

@@ -1,0 +1,114 @@
+import { Link } from "@tanstack/react-router";
+import { Menu, Moon, Sun, X } from "lucide-react";
+import { useState } from "react";
+
+import { Button } from "@/components/ui/button";
+import { navigation } from "@/lib/portfolio-data";
+import { cn } from "@/lib/utils";
+
+function ThemeToggle() {
+  const toggleTheme = () => {
+    const isDark = document.documentElement.classList.toggle("dark");
+    try {
+      localStorage.setItem("portfolio-theme", isDark ? "dark" : "light");
+    } catch {
+      // The visual theme still works when storage is unavailable.
+    }
+  };
+
+  return (
+    <Button
+      type="button"
+      variant="outline"
+      size="icon"
+      className="rounded-full"
+      onClick={toggleTheme}
+      aria-label="Toggle dark mode"
+      title="Toggle dark mode"
+    >
+      <Sun className="dark:hidden" aria-hidden="true" />
+      <Moon className="hidden dark:block" aria-hidden="true" />
+    </Button>
+  );
+}
+
+export function SiteHeader() {
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  return (
+    <header className="print-hidden sticky top-0 z-50 border-b border-border/80 bg-background/90 backdrop-blur-xl">
+      <a
+        href="#main-content"
+        className="absolute left-4 top-3 z-50 -translate-y-24 rounded-full bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground transition-transform focus:translate-y-0"
+      >
+        Skip to content
+      </a>
+      <div className="mx-auto flex h-20 max-w-[92rem] items-center justify-between gap-5 px-5 sm:px-8">
+        <Link to="/" className="group flex shrink-0 items-center gap-3" aria-label="Hrishikesh Shewalkar, home">
+          <span className="flex size-10 items-center justify-center rounded-xl bg-primary font-mono text-sm font-semibold tracking-tight text-primary-foreground shadow-float transition-transform group-hover:-rotate-3">
+            HS
+          </span>
+          <span className="hidden sm:block">
+            <span className="block text-sm font-bold tracking-tight">Hrishikesh Shewalkar</span>
+            <span className="mt-0.5 block text-[10px] font-semibold uppercase tracking-[0.13em] text-muted-foreground">
+              Quality Engineering
+            </span>
+          </span>
+        </Link>
+
+        <nav className="hidden items-center gap-0.5 xl:flex" aria-label="Primary navigation">
+          {navigation.map((item) => (
+            <Link
+              key={item.href}
+              to={item.href}
+              activeOptions={{ exact: item.href === "/" }}
+              className="rounded-full px-2.5 py-2 text-[11px] font-semibold text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground"
+              activeProps={{ className: "bg-accent text-accent-foreground" }}
+            >
+              {item.label}
+            </Link>
+          ))}
+        </nav>
+
+        <div className="flex shrink-0 items-center gap-2">
+          <ThemeToggle />
+          <Button
+            type="button"
+            variant="outline"
+            size="icon"
+            className="rounded-full xl:hidden"
+            onClick={() => setMenuOpen((open) => !open)}
+            aria-expanded={menuOpen}
+            aria-controls="mobile-navigation"
+            aria-label={menuOpen ? "Close navigation" : "Open navigation"}
+          >
+            {menuOpen ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
+          </Button>
+        </div>
+      </div>
+
+      <div
+        id="mobile-navigation"
+        className={cn(
+          "absolute left-0 right-0 top-full border-b border-border bg-background px-5 pb-6 pt-3 shadow-panel xl:hidden",
+          menuOpen ? "block" : "hidden",
+        )}
+      >
+        <nav className="mx-auto grid max-w-2xl grid-cols-2 gap-2" aria-label="Mobile navigation">
+          {navigation.map((item) => (
+            <Link
+              key={item.href}
+              to={item.href}
+              activeOptions={{ exact: item.href === "/" }}
+              onClick={() => setMenuOpen(false)}
+              className="rounded-xl px-4 py-3 text-sm font-semibold text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground"
+              activeProps={{ className: "bg-accent text-accent-foreground" }}
+            >
+              {item.label}
+            </Link>
+          ))}
+        </nav>
+      </div>
+    </header>
+  );
+}
