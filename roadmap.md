@@ -17,3 +17,10 @@
 - [x] Review the uploaded resume for all roles and responsibilities.
 - [x] Add all five roles to the Experience page and printable resume summary.
 - [x] Verify career history and mobile layout.
+
+# Interactive portfolio enhancements
+
+- [x] Add a scroll-driven quality lifecycle using only approved professional details.
+- [x] Add career-at-a-glance timeline navigation.
+- [x] Add an accessible full-screen trip photo viewer.
+- [x] Verify interactions, reduced motion, mobile layouts, and tests.

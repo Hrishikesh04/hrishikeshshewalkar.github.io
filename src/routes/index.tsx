@@ -12,6 +12,7 @@ import {
 } from "lucide-react";
 
 import { PageCta } from "@/components/page-cta";
+import { QualityJourney } from "@/components/quality-journey";
 import { SectionHeading } from "@/components/section-heading";
 import { Button } from "@/components/ui/button";
 import { experienceHighlights, resumeUrl } from "@/lib/portfolio-data";
@@ -181,6 +182,8 @@ function HomePage() {
           </div>
         </div>
       </section>
+
+      <QualityJourney />
 
       <section className="border-y border-border bg-muted/45">
         <div className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:py-24">

@@ -3,6 +3,7 @@ import { BriefcaseBusiness, Check, CircleCheck, UsersRound } from "lucide-react"
 
 import { PageCta } from "@/components/page-cta";
 import { CareerHistory } from "@/components/career-history";
+import { CareerTimeline } from "@/components/career-timeline";
 import { PageHero } from "@/components/page-hero";
 import { SectionHeading } from "@/components/section-heading";
 import { experienceHighlights } from "@/lib/portfolio-data";
@@ -37,8 +38,11 @@ function ExperiencePage() {
       <section aria-labelledby="career-history-heading" className="mx-auto max-w-5xl px-5 py-16 sm:px-8 lg:py-24">
         <p className="eyebrow text-primary">Career history</p>
         <h2 id="career-history-heading" className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl">My complete professional experience.</h2>
-        <p className="mt-4 mb-10 leading-7 text-muted-foreground">Roles, dates, and responsibilities from my uploaded resume, listed most recent first.</p>
-        <CareerHistory />
+        <p className="mt-4 leading-7 text-muted-foreground">Roles, dates, and responsibilities from my uploaded resume, listed most recent first.</p>
+        <CareerTimeline />
+        <div className="mt-10">
+          <CareerHistory />
+        </div>
       </section>
 
       <section className="mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:py-24">
