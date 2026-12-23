@@ -1,6 +1,6 @@
-import bmwBuilding from "@/assets/munich-bmw-building.jpeg.asset.json";
-import marienplatz from "@/assets/munich-marienplatz.jpeg.asset.json";
-import bmwOffice from "@/assets/munich-bmw-dcm-office.jpeg.asset.json";
+const bmwBuilding = `${import.meta.env.BASE_URL}images/munich-bmw-building.jpeg`;
+const marienplatz = `${import.meta.env.BASE_URL}images/munich-marienplatz.jpeg`;
+const bmwOffice = `${import.meta.env.BASE_URL}images/munich-bmw-dcm-office.jpeg`;
 
 
 export const resumeUrl = "/Hrishikesh_Update_Resume.pdf";
