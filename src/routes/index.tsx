@@ -24,7 +24,7 @@ import { createPortfolioHead } from "@/lib/seo";
 export const Route = createFileRoute("/")({
   head: () =>
     createPortfolioHead(
-      "Test Automation & Quality Engineering",
+      "",
       "Portfolio of Hrishikesh Shewalkar, Assistant Manager specializing in test automation, release validation, smoke testing, and enterprise PLM quality assurance.",
     ),
   component: HomePage,

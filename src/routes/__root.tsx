@@ -14,6 +14,7 @@ import { useEffect, type ReactNode } from "react";
 import appCss from "../styles.css?url";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
+import { portfolioBrandTitle } from "@/lib/seo";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 
 const themeScript = `
@@ -87,13 +88,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Hrishikesh Shewalkar | Quality Engineering" },
+      { title: portfolioBrandTitle },
       {
         name: "description",
         content: "Professional portfolio of Hrishikesh Shewalkar, Assistant Manager in Test Automation and Quality Engineering.",
       },
       { name: "author", content: "Hrishikesh Shewalkar" },
-      { property: "og:title", content: "Hrishikesh Shewalkar | Quality Engineering" },
+      { property: "og:title", content: portfolioBrandTitle },
+      { property: "og:site_name", content: portfolioBrandTitle },
       {
         property: "og:description",
         content: "Test automation, release validation, smoke testing, and enterprise PLM quality assurance.",
