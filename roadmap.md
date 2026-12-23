@@ -4,3 +4,16 @@
 - [x] Build the home page and all eight requested detail pages with only the supplied professional details.
 - [x] Add resume print support and honest placeholders for contact details and a resume PDF.
 - [x] Verify routing, theme behavior, mobile layout, metadata, and the production build.
+
+# Portfolio additions
+
+- [x] Add the three supplied Munich photos with approved location captions.
+- [x] Verify the photo gallery on desktop and mobile.
+- [x] Connect every resume mention to Hrishikesh_Update_Resume.pdf.
+- [x] Verify resume links and the PDF download.
+
+# Full professional experience
+
+- [x] Review the uploaded resume for all roles and responsibilities.
+- [x] Add all five roles to the Experience page and printable resume summary.
+- [x] Verify career history and mobile layout.
