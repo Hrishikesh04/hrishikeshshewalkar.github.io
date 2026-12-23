@@ -39,13 +39,27 @@ jobs:
         env:
           GITHUB_PAGES: "true"
 
+      # Verify generated static website files
+      - name: Verify static website
+        run: |
+          echo "Checking generated website files..."
+          ls -la .output/public
+
+          echo "Searching for index.html..."
+          find .output/public -name "index.html"
+
+          echo "Verifying homepage exists..."
+          test -f .output/public/index.html
+
+          echo "Static website verification successful!"
+
       - name: Setup GitHub Pages
         uses: actions/configure-pages@v5
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./dist
+          path: ./.output/public
 
       - name: Deploy website
         id: deployment
