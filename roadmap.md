@@ -24,3 +24,9 @@
 - [x] Add career-at-a-glance timeline navigation.
 - [x] Add an accessible full-screen trip photo viewer.
 - [x] Verify interactions, reduced motion, mobile layouts, and tests.
+
+# Background video
+
+- [x] Generate and optimize a silent engineering-themed background scene and still fallback.
+- [x] Add it to the home page with a pause control and reduced-motion support.
+- [x] Verify playback, fallback, readability, and mobile layout.

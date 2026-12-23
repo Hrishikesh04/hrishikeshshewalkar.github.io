@@ -11,6 +11,9 @@ import {
   ShieldCheck,
 } from "lucide-react";
 
+import studioVideo from "@/assets/quality-studio-loop.mp4.asset.json";
+import studioStill from "@/assets/quality-studio-still.webp.asset.json";
+import { EngineeringBackground } from "@/components/engineering-background";
 import { PageCta } from "@/components/page-cta";
 import { QualityJourney } from "@/components/quality-journey";
 import { SectionHeading } from "@/components/section-heading";
@@ -61,7 +64,7 @@ function QualityFramework() {
   return (
     <div className="relative animate-drift">
       <div className="absolute -inset-5 rounded-[2rem] bg-primary/10 blur-2xl" aria-hidden="true" />
-      <div className="relative overflow-hidden rounded-[1.75rem] border border-panel-line bg-panel text-panel-foreground shadow-panel">
+      <div className="relative overflow-hidden rounded-[1.75rem] border border-panel-line bg-panel/70 text-panel-foreground shadow-panel backdrop-blur-md">
         <div className="panel-grid absolute inset-0 opacity-35" aria-hidden="true" />
         <div className="relative p-6 sm:p-8">
           <div className="flex items-start justify-between gap-4">
@@ -109,33 +112,32 @@ function QualityFramework() {
 function HomePage() {
   return (
     <main id="main-content">
-      <section className="relative overflow-hidden">
-        <div className="grid-surface absolute inset-0 opacity-50" aria-hidden="true" />
-        <div className="absolute -left-32 top-32 size-80 rounded-full bg-accent/50 blur-3xl" aria-hidden="true" />
-        <div className="relative mx-auto grid max-w-7xl items-center gap-14 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-[1.08fr_0.92fr] lg:gap-20 lg:py-28">
+      <section className="relative isolate overflow-hidden bg-panel text-panel-foreground">
+        <EngineeringBackground videoUrl={studioVideo.url} posterUrl={studioStill.url} />
+        <div className="relative mx-auto grid max-w-7xl items-center gap-14 px-5 pb-24 pt-16 sm:px-8 sm:py-20 lg:grid-cols-[1.08fr_0.92fr] lg:gap-20 lg:py-28">
           <div className="animate-rise">
-            <div className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 py-2 shadow-sm">
+            <div className="inline-flex items-center gap-2 rounded-full border border-panel-line bg-panel/70 px-4 py-2 shadow-sm">
               <span className="size-2 rounded-full bg-signal" aria-hidden="true" />
-              <span className="eyebrow text-muted-foreground">Assistant Manager · Quality Engineering</span>
+              <span className="eyebrow text-panel-muted">Assistant Manager · Quality Engineering</span>
             </div>
             <h1 className="text-balance mt-7 font-display text-5xl font-extrabold leading-[1.03] tracking-[-0.055em] sm:text-6xl lg:text-[4.6rem]">
-              Quality, engineered for <span className="text-primary">every release.</span>
+              Quality, engineered for <span className="text-signal">every release.</span>
             </h1>
-            <p className="mt-7 max-w-xl text-lg leading-8 text-muted-foreground">
-              I’m <strong className="font-bold text-foreground">Hrishikesh Shewalkar</strong>, focused on test automation, release validation, smoke testing, and quality assurance for enterprise PLM applications.
+            <p className="mt-7 max-w-xl text-lg leading-8 text-panel-muted">
+              I’m <strong className="font-bold text-panel-foreground">Hrishikesh Shewalkar</strong>, focused on test automation, release validation, smoke testing, and quality assurance for enterprise PLM applications.
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
-              <Button asChild variant="hero" size="lg">
+              <Button asChild variant="signal" size="lg">
                 <Link to="/experience">Explore my experience <ArrowRight aria-hidden="true" /></Link>
               </Button>
               <Button asChild variant="soft" size="lg">
                 <a href={resumeUrl} target="_blank" rel="noopener noreferrer">View resume</a>
               </Button>
             </div>
-            <div className="mt-10 flex flex-wrap gap-x-6 gap-y-3 text-xs font-semibold text-muted-foreground">
+            <div className="mt-10 flex flex-wrap gap-x-6 gap-y-3 text-xs font-semibold text-panel-muted">
               {["Test Automation", "Release Readiness", "Stakeholder Collaboration"].map((item) => (
                 <span key={item} className="flex items-center gap-2">
-                  <Check className="size-4 text-primary" aria-hidden="true" /> {item}
+                  <Check className="size-4 text-signal" aria-hidden="true" /> {item}
                 </span>
               ))}
             </div>

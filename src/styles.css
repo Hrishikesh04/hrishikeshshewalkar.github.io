@@ -160,6 +160,10 @@
   background-size: 36px 36px;
 }
 
+@utility engineering-veil {
+  background: linear-gradient(90deg, color-mix(in oklab, var(--panel) 97%, transparent) 0%, color-mix(in oklab, var(--panel) 90%, transparent) 38%, color-mix(in oklab, var(--panel) 40%, transparent) 100%);
+}
+
 @utility eyebrow {
   font-family: var(--font-mono);
   font-size: 0.72rem;
