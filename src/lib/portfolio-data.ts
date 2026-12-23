@@ -1,9 +1,9 @@
 import bmwBuilding from "@/assets/munich-bmw-building.jpeg.asset.json";
 import marienplatz from "@/assets/munich-marienplatz.jpeg.asset.json";
 import bmwOffice from "@/assets/munich-bmw-dcm-office.jpeg.asset.json";
-import resumeAsset from "@/assets/hrishikesh-resume.pdf.asset.json";
 
-export const resumeUrl = resumeAsset.url;
+
+export const resumeUrl = `${import.meta.env.BASE_URL}Hrishikesh_Update_Resume.pdf`;
 
 export const navigation = [
   { label: "Home", href: "/" },
