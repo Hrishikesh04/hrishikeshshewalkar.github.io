@@ -34,12 +34,34 @@ jobs:
       - name: Install dependencies
         run: npm install
 
+      - name: Check source PDF
+        run: |
+          echo "Checking resume PDF in public folder..."
+          ls -lh public/Hrishikesh_Update_Resume.pdf
+
+          echo "Verifying PDF exists..."
+          test -f public/Hrishikesh_Update_Resume.pdf
+
+          echo "Source PDF verification successful!"
+
       - name: Build portfolio
-        run: npm run build
+        run: |
+          echo "Running portfolio build..."
+          npm run build
         env:
           GITHUB_PAGES: "true"
 
-      # Verify generated static website files
+      - name: Verify generated PDF
+        if: success() || failure()
+        run: |
+          echo "Checking generated PDF..."
+          ls -lh .output/public/Hrishikesh_Update_Resume.pdf
+
+          echo "Verifying generated PDF exists..."
+          test -f .output/public/Hrishikesh_Update_Resume.pdf
+
+          echo "Generated PDF verification successful!"
+
       - name: Verify static website
         run: |
           echo "Checking generated website files..."
