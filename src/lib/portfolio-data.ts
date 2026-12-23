@@ -1,3 +1,10 @@
+import bmwBuilding from "@/assets/munich-bmw-building.jpeg.asset.json";
+import marienplatz from "@/assets/munich-marienplatz.jpeg.asset.json";
+import bmwOffice from "@/assets/munich-bmw-dcm-office.jpeg.asset.json";
+import resumeAsset from "@/assets/hrishikesh-resume.pdf.asset.json";
+
+export const resumeUrl = resumeAsset.url;
+
 export const navigation = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
@@ -65,6 +72,71 @@ export const domains = [
   },
 ] as const;
 
+export const professionalExperience = [
+  {
+    company: "BMW TechWorks India",
+    role: "Assistant Manager – Quality Engineering & Automation",
+    period: "Oct 2025 – Present",
+    location: "Pune, Maharashtra, India",
+    responsibilities: [
+      "Lead the strategic selection and implementation of automation tools – Playwright, Selenium, and UFT – to align with modern web and enterprise application architectures, ensuring long-term framework scalability.",
+      "Architect and maintain scalable, multi-language test automation frameworks using Java, JavaScript, and TypeScript, achieving 90%+ script reusability and high stability across product releases.",
+      "Spearhead the end-to-end migration of legacy UFT automation suites to modern stacks (Playwright/Selenium), reducing test execution time by ~40% and significantly lowering infrastructure licensing costs.",
+      "Orchestrated the seamless integration of automated test suites into CI/CD pipelines (Jenkins, GitHub Actions), enabling continuous testing and same-day production deployments.",
+      "Provide technical leadership through structured code reviews, pair programming, and enforcement of standardized design patterns including Page Object Model (POM) and SOLID principles across a team of 10+ engineers.",
+      "Drive a culture of quality engineering excellence by conducting test design workshops, mentoring junior and mid-level QA engineers, and establishing org-wide automation standards.",
+    ],
+  },
+  {
+    company: "Dassault Systèmes",
+    role: "Research & Development Specialist – Quality Assurance",
+    period: "Jun 2021 – Oct 2025",
+    location: "",
+    responsibilities: [
+      "Designed, developed, and scaled robust automation frameworks for complex R&D product suites using Selenium WebDriver, Cypress, and WebdriverIO (JavaScript), supporting cross-browser and cross-platform test coverage.",
+      "Implemented BDD-based automation pipelines using Cucumber and TestNG, improving test traceability, enabling non-technical stakeholders to co-author acceptance scenarios, and reducing ambiguity in requirements.",
+      "Built comprehensive API automation test suites using RestAssured and Postman, achieving full regression coverage for RESTful microservices and surfacing integration defects early in the SDLC.",
+      "Rolled out cloud-based parallel test execution on BrowserStack and Sauce Labs across 30+ browser/OS combinations, eliminating on-premise infrastructure dependency and accelerating feedback loops.",
+      "Championed Agile/Scrum QA ceremonies – sprint planning, retrospectives, and daily standups – ensuring QA deliverables were tightly aligned with development velocity and product milestones.",
+      "Drove a shift-left testing strategy across product teams, embedding automated quality checks earlier in the development lifecycle and measurably reducing late-stage defect discovery.",
+      "Collaborated with global cross-functional teams including developers, product managers, and release engineers to define and enforce quality gates throughout the release pipeline.",
+    ],
+  },
+  {
+    company: "NUCLEON AI PRIVATE LIMITED",
+    role: "Business Analyst – QA",
+    period: "Jan 2021 – Jun 2021",
+    location: "Pune, Maharashtra, India",
+    responsibilities: [
+      "Served as the bridge between business stakeholders and QA engineering teams, translating product requirements into detailed, actionable test plans, test cases, and acceptance criteria for AI-driven SaaS products.",
+      "Performed functional, regression, and exploratory testing on AI-powered product features, managing the full defect lifecycle from discovery through root cause analysis and resolution verification.",
+      "Collaborated with product managers and developers to refine user stories, identify edge cases, and ensure complete coverage of business-critical workflows prior to production release.",
+    ],
+  },
+  {
+    company: "HDFC Bank Limited",
+    role: "MBA Intern – Digitalization Project",
+    period: "May 2019 – Jul 2019",
+    location: "Chinchwad, Maharashtra, India",
+    responsibilities: [
+      "Contributed to the bank’s internal Digitalization initiative, analyzing existing manual workflows and identifying opportunities for digital process transformation across retail banking operations.",
+      "Produced documentation and presentations supporting the adoption of digital tools, collaborating with cross-functional stakeholders to ensure alignment with compliance and operational requirements.",
+    ],
+  },
+  {
+    company: "Tata Consultancy Services",
+    role: "Software QA Engineer",
+    period: "Aug 2016 – Jul 2018",
+    location: "Mumbai, Maharashtra, India",
+    responsibilities: [
+      "Developed and maintained automated regression test suites using Selenium WebDriver with Java and TestNG for large-scale enterprise banking and financial applications, ensuring high release confidence.",
+      "Executed comprehensive functional, integration, system, and regression test cycles; consistently delivered zero-defect releases through rigorous defect analysis, triage, and root cause investigation.",
+      "Collaborated within cross-functional Agile teams of 20+ members, driving sprint-level test planning, test execution, and real-time defect reporting through JIRA across multiple concurrent releases.",
+      "Authored detailed test plans, test cases, and test summary reports aligned with project requirements, contributing to a well-documented and auditable QA process for enterprise clients.",
+    ],
+  },
+] as const;
+
 export const experienceHighlights = [
   {
     title: "Critical production releases",
@@ -108,6 +180,30 @@ export const internationalVisits = [
     name: "Salzburg",
     location: "Austria",
     description: "Visited Salzburg, Austria, alongside the Munich international experience.",
+  },
+] as const;
+
+export const internationalPhotos = [
+  {
+    title: "Iconic BMW building",
+    location: "Munich, Germany",
+    caption: "The iconic BMW building in Munich, photographed at night.",
+    alt: "The illuminated BMW building in Munich at night",
+    src: bmwBuilding.url,
+  },
+  {
+    title: "Marienplatz",
+    location: "Munich, Germany",
+    caption: "A visit to Marienplatz, one of Munich’s famous spots.",
+    alt: "Hrishikesh at Marienplatz in front of Munich’s historic architecture",
+    src: marienplatz.url,
+  },
+  {
+    title: "BMW DCM office",
+    location: "Munich, Germany",
+    caption: "In front of the BMW DCM office during my Munich trip.",
+    alt: "Hrishikesh standing in front of the BMW DCM office",
+    src: bmwOffice.url,
   },
 ] as const;
 
