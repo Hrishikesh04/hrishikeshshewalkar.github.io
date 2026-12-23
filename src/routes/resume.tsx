@@ -31,7 +31,7 @@ function ResumePage() {
               <Printer aria-hidden="true" /> Print / save as PDF
             </Button>
             <Button asChild variant="soft" size="lg">
-              <a href={resumeUrl} download="Hrishikesh_Update_Resume.pdf"><Download aria-hidden="true" /> Download resume PDF</a>
+            <a href="#download-resume" onClick={(event) => { event.preventDefault(); window.location.href = resumeUrl; }}><Download aria-hidden="true" /> Download resume PDF</a>
             </Button>
           </div>
           <p className="mt-4 text-xs text-muted-foreground">The download is my original uploaded resume. The summary below remains available for printing.</p>
