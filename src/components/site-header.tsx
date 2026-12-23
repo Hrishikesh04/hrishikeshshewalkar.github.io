@@ -3,7 +3,7 @@ import { Menu, Moon, Sun, X } from "lucide-react";
 import { useState } from "react";
 
 import { Button } from "@/components/ui/button";
-import { navigation } from "@/lib/portfolio-data";
+import { navigation, resumeUrl } from "@/lib/portfolio-data";
 import { cn } from "@/lib/utils";
 
 function ThemeToggle() {
@@ -57,7 +57,9 @@ export function SiteHeader() {
         </Link>
 
         <nav className="hidden items-center gap-0.5 xl:flex" aria-label="Primary navigation">
-          {navigation.map((item) => (
+          {navigation.map((item) => item.href === "/resume" ? (
+            <a key={item.href} href={resumeUrl} target="_blank" rel="noopener noreferrer" className="rounded-full px-2.5 py-2 text-[11px] font-semibold text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground">{item.label}</a>
+          ) : (
             <Link
               key={item.href}
               to={item.href}
@@ -95,7 +97,9 @@ export function SiteHeader() {
         )}
       >
         <nav className="mx-auto grid max-w-2xl grid-cols-2 gap-2" aria-label="Mobile navigation">
-          {navigation.map((item) => (
+          {navigation.map((item) => item.href === "/resume" ? (
+            <a key={item.href} href={resumeUrl} target="_blank" rel="noopener noreferrer" onClick={() => setMenuOpen(false)} className="rounded-xl px-4 py-3 text-sm font-semibold text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground">{item.label}</a>
+          ) : (
             <Link
               key={item.href}
               to={item.href}

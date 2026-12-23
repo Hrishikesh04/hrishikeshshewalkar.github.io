@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowUpRight } from "lucide-react";
+import { resumeUrl } from "@/lib/portfolio-data";
 
 export function SiteFooter() {
   return (
@@ -29,14 +30,16 @@ export function SiteFooter() {
           <div className="md:justify-self-end">
             <p className="eyebrow text-panel-muted">Professional profile</p>
             <p className="mt-5 max-w-xs text-sm leading-7 text-panel-muted">
-              Review my experience or use the print-friendly resume for your recruitment process.
+              Review my experience or open my resume for your recruitment process.
             </p>
-            <Link
-              to="/resume"
+            <a
+              href={resumeUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-signal transition-opacity hover:opacity-80"
             >
               View resume <ArrowUpRight className="size-4" aria-hidden="true" />
-            </Link>
+            </a>
           </div>
         </div>
         <div className="mt-12 flex flex-col gap-3 border-t border-panel-line pt-6 text-xs text-panel-muted sm:flex-row sm:items-center sm:justify-between">

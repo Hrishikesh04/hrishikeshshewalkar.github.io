@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { ArrowRight, FileText } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
+import { resumeUrl } from "@/lib/portfolio-data";
 
 export function PageCta() {
   return (
@@ -21,7 +22,7 @@ export function PageCta() {
             <Link to="/contact">Contact me <ArrowRight aria-hidden="true" /></Link>
           </Button>
           <Button asChild variant="soft" size="lg">
-            <Link to="/resume"><FileText aria-hidden="true" /> View resume</Link>
+            <a href={resumeUrl} target="_blank" rel="noopener noreferrer"><FileText aria-hidden="true" /> View resume</a>
           </Button>
         </div>
       </div>
