@@ -3,7 +3,7 @@ import marienplatz from "@/assets/munich-marienplatz.jpeg.asset.json";
 import bmwOffice from "@/assets/munich-bmw-dcm-office.jpeg.asset.json";
 
 
-export const resumeUrl = `${import.meta.env.BASE_URL}Hrishikesh_Update_Resume.pdf`;
+export const resumeUrl = "/Hrishikesh_Update_Resume.pdf";
 
 export const navigation = [
   { label: "Home", href: "/" },
