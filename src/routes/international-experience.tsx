@@ -4,7 +4,7 @@ import { Building2, Check, Globe2, Landmark, MapPin, Mountain, Plane, UsersRound
 import { PageCta } from "@/components/page-cta";
 import { PageHero } from "@/components/page-hero";
 import { SectionHeading } from "@/components/section-heading";
-import { internationalVisits } from "@/lib/portfolio-data";
+import { internationalPhotos, internationalVisits } from "@/lib/portfolio-data";
 import { createPortfolioHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/international-experience")({
@@ -53,6 +53,28 @@ function InternationalExperiencePage() {
                 <p className="mt-3 text-sm leading-7 text-panel-muted">Collaborated with global teams in an international working environment.</p>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="trip-gallery-heading" className="border-t border-border bg-muted/45">
+        <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:py-24">
+          <p className="eyebrow text-primary">Trip photographs</p>
+          <h2 id="trip-gallery-heading" className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl">Moments from Munich.</h2>
+          <p className="mt-4 max-w-2xl leading-7 text-muted-foreground">Personal photographs from the BMW building, Marienplatz, and the BMW DCM office.</p>
+          <div className="mt-10 grid items-start gap-6 md:grid-cols-3">
+            {internationalPhotos.map((photo) => (
+              <figure key={photo.title} className="overflow-hidden rounded-2xl border border-border bg-card shadow-sm">
+                <div className="flex aspect-[3/4] items-center justify-center bg-panel">
+                  <img src={photo.src} alt={photo.alt} loading="lazy" decoding="async" className="size-full object-contain" />
+                </div>
+                <figcaption className="p-6">
+                  <h3 className="text-xl font-bold tracking-tight">{photo.title}</h3>
+                  <p className="mt-2 flex items-center gap-1.5 text-xs font-semibold text-primary"><MapPin className="size-3.5" aria-hidden="true" /> {photo.location}</p>
+                  <p className="mt-3 text-sm leading-6 text-muted-foreground">{photo.caption}</p>
+                </figcaption>
+              </figure>
+            ))}
           </div>
         </div>
       </section>

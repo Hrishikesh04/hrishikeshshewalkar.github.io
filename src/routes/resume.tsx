@@ -2,7 +2,8 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Award, Check, Download, Globe2, Printer } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
-import { experienceHighlights, skillGroups } from "@/lib/portfolio-data";
+import { CareerHistory } from "@/components/career-history";
+import { experienceHighlights, resumeUrl, skillGroups } from "@/lib/portfolio-data";
 import { createPortfolioHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/resume")({
@@ -23,17 +24,17 @@ function ResumePage() {
           <p className="eyebrow text-primary">Professional resume</p>
           <h1 className="text-balance mt-5 text-4xl font-extrabold tracking-[-0.045em] sm:text-5xl">A concise profile for recruiters.</h1>
           <p className="mt-5 max-w-2xl leading-7 text-muted-foreground">
-            Review the professional summary below, then print or save it as a PDF using your browser’s print dialog.
+            Download my uploaded resume, or review and print the professional summary below.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Button type="button" variant="hero" size="lg" onClick={() => window.print()}>
               <Printer aria-hidden="true" /> Print / save as PDF
             </Button>
-            <Button type="button" variant="soft" size="lg" disabled title="A resume PDF has not been uploaded yet">
-              <Download aria-hidden="true" /> PDF to be added
+            <Button asChild variant="soft" size="lg">
+              <a href={resumeUrl} download="Hrishikesh_Update_Resume.pdf"><Download aria-hidden="true" /> Download resume PDF</a>
             </Button>
           </div>
-          <p className="mt-4 text-xs text-muted-foreground">The direct download button is a placeholder until a resume PDF is provided.</p>
+          <p className="mt-4 text-xs text-muted-foreground">The download is my original uploaded resume. The summary below remains available for printing.</p>
         </div>
       </section>
 
@@ -89,6 +90,11 @@ function ResumePage() {
                 </li>
               ))}
             </ul>
+          </section>
+
+          <section aria-labelledby="resume-career-heading" className="border-b border-border py-8">
+            <h3 id="resume-career-heading" className="eyebrow text-primary">Full career history</h3>
+            <div className="mt-6"><CareerHistory /></div>
           </section>
 
           <section className="border-b border-border py-8">

@@ -1,9 +1,9 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute } from "@tanstack/react-router";
 import { ArrowRight, Check, FileText, Linkedin, Mail, MessageSquareText } from "lucide-react";
 
 import { PageHero } from "@/components/page-hero";
 import { Button } from "@/components/ui/button";
-import { contactDetails } from "@/lib/portfolio-data";
+import { contactDetails, resumeUrl } from "@/lib/portfolio-data";
 import { createPortfolioHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/contact")({
@@ -78,10 +78,10 @@ function ContactPage() {
         <div className="mx-auto flex max-w-6xl flex-col gap-6 px-5 py-12 sm:flex-row sm:items-center sm:justify-between sm:px-8">
           <div>
             <p className="eyebrow text-soft-foreground/70">Prefer a concise overview?</p>
-            <h2 className="mt-3 text-2xl font-bold text-soft-foreground">Review the print-friendly professional resume.</h2>
+            <h2 className="mt-3 text-2xl font-bold text-soft-foreground">Review my professional resume.</h2>
           </div>
           <Button asChild variant="hero" size="lg">
-            <Link to="/resume"><FileText aria-hidden="true" /> View resume <ArrowRight aria-hidden="true" /></Link>
+            <a href={resumeUrl} target="_blank" rel="noopener noreferrer"><FileText aria-hidden="true" /> View resume <ArrowRight aria-hidden="true" /></a>
           </Button>
         </div>
       </section>

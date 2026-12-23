@@ -14,7 +14,7 @@ import {
 import { PageCta } from "@/components/page-cta";
 import { SectionHeading } from "@/components/section-heading";
 import { Button } from "@/components/ui/button";
-import { experienceHighlights } from "@/lib/portfolio-data";
+import { experienceHighlights, resumeUrl } from "@/lib/portfolio-data";
 import { createPortfolioHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/")({
@@ -128,7 +128,7 @@ function HomePage() {
                 <Link to="/experience">Explore my experience <ArrowRight aria-hidden="true" /></Link>
               </Button>
               <Button asChild variant="soft" size="lg">
-                <Link to="/resume">View professional profile</Link>
+                <a href={resumeUrl} target="_blank" rel="noopener noreferrer">View resume</a>
               </Button>
             </div>
             <div className="mt-10 flex flex-wrap gap-x-6 gap-y-3 text-xs font-semibold text-muted-foreground">

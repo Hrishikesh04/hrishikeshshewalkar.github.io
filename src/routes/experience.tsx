@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { BriefcaseBusiness, Check, CircleCheck, UsersRound } from "lucide-react";
 
 import { PageCta } from "@/components/page-cta";
+import { CareerHistory } from "@/components/career-history";
 import { PageHero } from "@/components/page-hero";
 import { SectionHeading } from "@/components/section-heading";
 import { experienceHighlights } from "@/lib/portfolio-data";
@@ -11,7 +12,7 @@ export const Route = createFileRoute("/experience")({
   head: () =>
     createPortfolioHead(
       "Professional Experience",
-      "Professional experience highlights for Hrishikesh Shewalkar, Assistant Manager supporting production releases, smoke testing, validation leadership, stakeholder collaboration, and UFT automation.",
+      "Hrishikesh Shewalkar’s career history at BMW TechWorks India, Dassault Systèmes, Nucleon AI, HDFC Bank, and Tata Consultancy Services, with roles, dates, and responsibilities.",
     ),
   component: ExperiencePage,
 });
@@ -22,7 +23,7 @@ function ExperiencePage() {
       <PageHero
         eyebrow="Professional experience"
         title="Validation leadership for critical releases."
-        description="My professional work centers on enterprise application quality, from test automation and smoke testing coordination to release validation and stakeholder communication."
+        description="My career spans quality engineering, automation, R&D quality assurance, business analysis, and a banking digitalization internship. Explore all five roles below, from my current position back to my earlier experience."
       >
         <div className="inline-flex items-center gap-3 rounded-2xl border border-border bg-card px-5 py-4 shadow-sm">
           <BriefcaseBusiness className="size-5 text-primary" aria-hidden="true" />
@@ -32,6 +33,13 @@ function ExperiencePage() {
           </div>
         </div>
       </PageHero>
+
+      <section aria-labelledby="career-history-heading" className="mx-auto max-w-5xl px-5 py-16 sm:px-8 lg:py-24">
+        <p className="eyebrow text-primary">Career history</p>
+        <h2 id="career-history-heading" className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl">My complete professional experience.</h2>
+        <p className="mt-4 mb-10 leading-7 text-muted-foreground">Roles, dates, and responsibilities from my uploaded resume, listed most recent first.</p>
+        <CareerHistory />
+      </section>
 
       <section className="mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:py-24">
         <div className="grid gap-12 lg:grid-cols-[0.72fr_1.28fr] lg:gap-20">
