@@ -43,14 +43,14 @@ export function SiteHeader() {
       >
         Skip to content
       </a>
-      <div className="mx-auto flex h-20 max-w-[92rem] items-center justify-between gap-5 px-5 sm:px-8">
-        <Link to="/" className="group flex shrink-0 items-center gap-3" aria-label="Hrishikesh Shewalkar, home">
-          <span className="flex size-10 items-center justify-center rounded-xl bg-primary font-mono text-sm font-semibold tracking-tight text-primary-foreground shadow-float transition-transform group-hover:-rotate-3">
+      <div className="mx-auto grid h-20 max-w-[92rem] grid-cols-[minmax(0,1fr)_auto] items-center gap-3 px-4 min-[375px]:px-5 sm:flex sm:justify-between sm:gap-5 sm:px-8">
+        <Link to="/" className="group flex min-w-0 items-center gap-2.5 sm:gap-3" aria-label="Hrishikesh Shewalkar, home">
+          <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-primary font-mono text-sm font-semibold tracking-tight text-primary-foreground shadow-float transition-transform group-hover:-rotate-3">
             HS
           </span>
-          <span className="hidden sm:block">
-            <span className="block text-sm font-bold tracking-tight">Hrishikesh Shewalkar</span>
-            <span className="mt-0.5 block text-[10px] font-semibold uppercase tracking-[0.13em] text-muted-foreground">
+          <span className="block min-w-0">
+            <span className="block whitespace-nowrap text-[11px] font-bold tracking-tight min-[375px]:text-xs sm:text-sm">Hrishikesh Shewalkar</span>
+            <span className="mt-0.5 block whitespace-nowrap text-[8px] font-semibold uppercase tracking-[0.08em] text-muted-foreground min-[375px]:text-[9px] sm:text-[10px] sm:tracking-[0.13em]">
               Quality Engineering
             </span>
           </span>
