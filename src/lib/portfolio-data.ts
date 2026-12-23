@@ -223,6 +223,7 @@ export const internationalPhotos = [
 ] as const;
 
 export const contactDetails = {
-  email: "",
-  linkedin: "",
+  whatsapp: "+918600753553",
+  email: "Shewalkar.akshay123@gmail.com",
+  linkedin: "https://www.linkedin.com/in/hrishikesh-sanjayrao-shewalkar-42545286",
 } as const;

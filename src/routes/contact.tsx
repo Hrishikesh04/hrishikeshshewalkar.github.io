@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { ArrowRight, Check, FileText, Linkedin, Mail, MessageSquareText } from "lucide-react";
+import { ArrowRight, Check, FileText, Linkedin, Mail, MessageCircle, MessageSquareText } from "lucide-react";
 
 import { PageHero } from "@/components/page-hero";
 import { Button } from "@/components/ui/button";
@@ -34,11 +34,7 @@ function ContactPage() {
                 </span>
                 <h2 className="mt-7 text-xl font-bold">Email</h2>
                 <p className="mt-2 text-sm leading-6 text-muted-foreground">For professional and recruitment inquiries.</p>
-                {contactDetails.email ? (
-                  <a href={`mailto:${contactDetails.email}`} className="mt-6 block break-all text-sm font-bold text-primary hover:underline">{contactDetails.email}</a>
-                ) : (
-                  <div className="mt-6 rounded-xl border border-dashed border-border bg-muted/40 px-4 py-3 text-sm font-semibold text-muted-foreground">Email address to be added</div>
-                )}
+                <a href={`mailto:${contactDetails.email}`} className="mt-6 block break-all text-sm font-bold text-primary hover:underline">{contactDetails.email}</a>
               </article>
 
               <article className="rounded-[1.5rem] border border-border bg-card p-7 shadow-sm">
@@ -47,16 +43,26 @@ function ContactPage() {
                 </span>
                 <h2 className="mt-7 text-xl font-bold">LinkedIn</h2>
                 <p className="mt-2 text-sm leading-6 text-muted-foreground">Connect and view my professional profile.</p>
-                {contactDetails.linkedin ? (
-                  <a href={contactDetails.linkedin} target="_blank" rel="noreferrer" className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-primary hover:underline">View LinkedIn profile <ArrowRight className="size-4" aria-hidden="true" /></a>
-                ) : (
-                  <div className="mt-6 rounded-xl border border-dashed border-border bg-muted/40 px-4 py-3 text-sm font-semibold text-muted-foreground">LinkedIn URL to be added</div>
-                )}
+                <a href={contactDetails.linkedin} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-primary hover:underline">View LinkedIn profile <ArrowRight className="size-4" aria-hidden="true" /></a>
+              </article>
+
+              <article className="rounded-[1.5rem] border border-border bg-card p-7 shadow-sm sm:col-span-2">
+                <span className="flex size-12 items-center justify-center rounded-2xl bg-accent text-accent-foreground">
+                  <MessageCircle className="size-5" aria-hidden="true" />
+                </span>
+                <h2 className="mt-7 text-xl font-bold">WhatsApp</h2>
+                <p className="mt-2 text-sm leading-6 text-muted-foreground">Start a professional conversation on WhatsApp.</p>
+                <a
+                  href={`https://wa.me/${contactDetails.whatsapp.replace("+", "")}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Chat with Hrishikesh Shewalkar on WhatsApp"
+                  className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-primary hover:underline"
+                >
+                  {contactDetails.whatsapp} <ArrowRight className="size-4" aria-hidden="true" />
+                </a>
               </article>
             </div>
-            <p className="mt-5 text-xs leading-6 text-muted-foreground">
-              Contact details are intentionally left as placeholders and can be updated when provided.
-            </p>
           </div>
 
           <aside className="rounded-[1.75rem] bg-panel p-8 text-panel-foreground shadow-panel sm:p-9">
