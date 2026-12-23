@@ -2,7 +2,6 @@ const bmwBuilding = `${import.meta.env.BASE_URL}images/munich-bmw-building.jpeg`
 const marienplatz = `${import.meta.env.BASE_URL}images/munich-marienplatz.jpeg`;
 const bmwOffice = `${import.meta.env.BASE_URL}images/munich-bmw-dcm-office.jpeg`;
 
-
 export const resumeUrl = "/Hrishikesh_Update_Resume.pdf";
 
 export const navigation = [
@@ -31,7 +30,11 @@ export const skillGroups = [
   {
     title: "Quality & release assurance",
     description: "Structured validation that supports confident production releases.",
-    skills: ["Quality Engineering", "Release Validation", "Smoke Testing"],
+    skills: [
+      "Quality Engineering",
+      "Release Validation",
+      "Smoke Testing",
+    ],
   },
   {
     title: "Planning & collaboration",
@@ -140,23 +143,28 @@ export const professionalExperience = [
 export const experienceHighlights = [
   {
     title: "Critical production releases",
-    description: "Supported critical production releases with a focus on quality and readiness.",
+    description:
+      "Supported critical production releases with a focus on quality and readiness.",
   },
   {
     title: "Cross-application smoke testing",
-    description: "Coordinated smoke testing activities across multiple applications.",
+    description:
+      "Coordinated smoke testing activities across multiple applications.",
   },
   {
     title: "Business collaboration",
-    description: "Worked closely with business stakeholders and application owners.",
+    description:
+      "Worked closely with business stakeholders and application owners.",
   },
   {
     title: "Validation leadership",
-    description: "Led test validation efforts and release readiness activities.",
+    description:
+      "Led test validation efforts and release readiness activities.",
   },
   {
     title: "Automation contribution",
-    description: "Contributed to automation initiatives using UFT.",
+    description:
+      "Contributed to automation initiatives using UFT.",
   },
 ] as const;
 
@@ -164,22 +172,26 @@ export const internationalVisits = [
   {
     name: "BMW Headquarters",
     location: "Munich, Germany",
-    description: "Visited BMW Headquarters during the Munich business trip.",
+    description:
+      "Visited BMW Headquarters during the Munich business trip.",
   },
   {
     name: "BMW Office Munich",
     location: "Munich, Germany",
-    description: "Visited the BMW office in Munich as part of the international experience.",
+    description:
+      "Visited the BMW office in Munich as part of the international experience.",
   },
   {
     name: "Marienplatz",
     location: "Munich, Germany",
-    description: "Visited Marienplatz, Munich’s central square, during the trip.",
+    description:
+      "Visited Marienplatz, Munich’s central square, during the trip.",
   },
   {
     name: "Salzburg",
     location: "Austria",
-    description: "Visited Salzburg, Austria, alongside the Munich international experience.",
+    description:
+      "Visited Salzburg, Austria, alongside the Munich international experience.",
   },
 ] as const;
 
@@ -187,23 +199,26 @@ export const internationalPhotos = [
   {
     title: "Iconic BMW building",
     location: "Munich, Germany",
-    caption: "The iconic BMW building in Munich, photographed at night.",
+    caption:
+      "The iconic BMW building in Munich, photographed at night.",
     alt: "The illuminated BMW building in Munich at night",
-    src: bmwBuilding.url,
+    src: bmwBuilding,
   },
   {
     title: "Marienplatz",
     location: "Munich, Germany",
-    caption: "A visit to Marienplatz, one of Munich’s famous spots.",
+    caption:
+      "A visit to Marienplatz, one of Munich’s famous spots.",
     alt: "Hrishikesh at Marienplatz in front of Munich’s historic architecture",
-    src: marienplatz.url,
+    src: marienplatz,
   },
   {
     title: "BMW DCM office",
     location: "Munich, Germany",
-    caption: "In front of the BMW DCM office during my Munich trip.",
+    caption:
+      "In front of the BMW DCM office during my Munich trip.",
     alt: "Hrishikesh standing in front of the BMW DCM office",
-    src: bmwOffice.url,
+    src: bmwOffice,
   },
 ] as const;
 
