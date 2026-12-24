@@ -35,3 +35,8 @@
 
 - [x] Update the public name in website text, metadata, accessibility labels, and supporting references.
 - [x] Verify all pages and header spacing on desktop and phones.
+
+# Interactive menus
+
+- [x] Add subtle menu highlights, selected-page indicators, and a mobile opening effect.
+- [x] Check desktop, mobile, both themes, keyboard focus, and reduced motion.

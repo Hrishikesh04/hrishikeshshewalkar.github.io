@@ -193,6 +193,71 @@
   text-transform: uppercase;
 }
 
+@utility menu-link {
+  position: relative;
+  transition: background-color 180ms ease, color 180ms ease, transform 180ms ease;
+
+  &::after {
+    content: "";
+    position: absolute;
+    left: 18%;
+    right: 18%;
+    bottom: 3px;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--primary);
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 180ms ease;
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 3px;
+    background: var(--accent);
+    color: var(--accent-foreground);
+  }
+
+  &:focus-visible::after,
+  &.menu-link-selected::after {
+    transform: scaleX(1);
+  }
+
+  @media (hover: hover) {
+    &:hover {
+      background: var(--accent);
+      color: var(--accent-foreground);
+      transform: translateY(-2px);
+    }
+
+    &:hover::after {
+      transform: scaleX(1);
+    }
+  }
+
+  &:active {
+    transform: translateY(0);
+    background: var(--accent);
+    color: var(--accent-foreground);
+  }
+}
+
+@utility menu-reveal {
+  animation: menu-reveal 180ms ease-out both;
+  transform-origin: top;
+}
+
+@keyframes menu-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 @utility text-balance {
   text-wrap: balance;
 }

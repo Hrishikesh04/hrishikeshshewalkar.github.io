@@ -126,7 +126,7 @@ export function SiteHeader() {
                 href={resumeUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="rounded-full px-2.5 py-2 text-[11px] font-semibold text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground"
+                className="menu-link rounded-full px-2.5 py-2 text-[11px] font-semibold text-muted-foreground"
               >
                 {item.label}
               </a>
@@ -139,10 +139,10 @@ export function SiteHeader() {
                 activeOptions={{
                   exact: item.href === "/",
                 }}
-                className="rounded-full px-2.5 py-2 text-[11px] font-semibold text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground"
+                className="menu-link rounded-full px-2.5 py-2 text-[11px] font-semibold text-muted-foreground"
                 activeProps={{
                   className:
-                    "bg-accent text-accent-foreground",
+                    "bg-accent text-accent-foreground menu-link-selected",
                 }}
               >
                 {item.label}
@@ -192,7 +192,7 @@ export function SiteHeader() {
         id="mobile-navigation"
         className={cn(
           "absolute left-0 right-0 top-full border-b border-border bg-background px-5 pb-6 pt-3 shadow-panel xl:hidden",
-          menuOpen ? "block" : "hidden"
+          menuOpen ? "menu-reveal block" : "hidden"
         )}
       >
 
@@ -212,7 +212,7 @@ export function SiteHeader() {
                 onClick={() =>
                   setMenuOpen(false)
                 }
-                className="rounded-xl px-4 py-3 text-sm font-semibold text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground"
+                className="menu-link rounded-xl px-4 py-3 text-sm font-semibold text-muted-foreground"
               >
                 {item.label}
               </a>
@@ -228,10 +228,10 @@ export function SiteHeader() {
                 onClick={() =>
                   setMenuOpen(false)
                 }
-                className="rounded-xl px-4 py-3 text-sm font-semibold text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground"
+                className="menu-link rounded-xl px-4 py-3 text-sm font-semibold text-muted-foreground"
                 activeProps={{
                   className:
-                    "bg-accent text-accent-foreground",
+                    "bg-accent text-accent-foreground menu-link-selected",
                 }}
               >
                 {item.label}
