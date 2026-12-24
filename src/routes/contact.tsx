@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { ArrowRight, Check, FileText, Instagram, Linkedin, Mail, MessageCircle, MessageSquareText } from "lucide-react";
+import { ArrowRight, Check, FileText, Linkedin, MessageSquareText } from "lucide-react";
+import { SiGmail, SiInstagram, SiWhatsapp } from "react-icons/si";
 
 import { PageHero } from "@/components/page-hero";
 import { Button } from "@/components/ui/button";
@@ -30,7 +31,7 @@ function ContactPage() {
             <div className="grid gap-5 sm:grid-cols-2">
               <article className="rounded-[1.5rem] border border-border bg-card p-7 shadow-sm">
                 <span className="flex size-12 items-center justify-center rounded-2xl bg-accent text-accent-foreground">
-                  <Mail className="size-5" aria-hidden="true" />
+                  <SiGmail className="size-5" aria-hidden="true" />
                 </span>
                 <h2 className="mt-7 text-xl font-bold">Email</h2>
                 <p className="mt-2 text-sm leading-6 text-muted-foreground">For professional and recruitment inquiries.</p>
@@ -48,7 +49,7 @@ function ContactPage() {
 
               <article className="rounded-[1.5rem] border border-border bg-card p-7 shadow-sm">
                 <span className="flex size-12 items-center justify-center rounded-2xl bg-accent text-accent-foreground">
-                  <MessageCircle className="size-5" aria-hidden="true" />
+                  <SiWhatsapp className="size-5" aria-hidden="true" />
                 </span>
                 <h2 className="mt-7 text-xl font-bold">WhatsApp</h2>
                 <p className="mt-2 text-sm leading-6 text-muted-foreground">Start a professional conversation on WhatsApp.</p>
@@ -65,7 +66,7 @@ function ContactPage() {
 
               <article className="rounded-[1.5rem] border border-border bg-card p-7 shadow-sm">
                 <span className="flex size-12 items-center justify-center rounded-2xl bg-accent text-accent-foreground">
-                  <Instagram className="size-5" aria-hidden="true" />
+                  <SiInstagram className="size-5" aria-hidden="true" />
                 </span>
                 <h2 className="mt-7 text-xl font-bold">Instagram</h2>
                 <p className="mt-2 text-sm leading-6 text-muted-foreground">Follow my Instagram profile.</p>

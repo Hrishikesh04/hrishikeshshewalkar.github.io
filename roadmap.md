@@ -63,3 +63,8 @@
 - [x] Add an Instagram card to the Contact page using the shared contact details.
 - [x] Verify the link, layout, and both themes on desktop and phones.
 - [x] Replace the placeholder Instagram username with the real one from the user.
+
+# Contact brand icons
+
+- [x] Use the real Gmail, WhatsApp, Instagram, and LinkedIn marks on the Contact page.
+- [x] Verify the icons, links, layout, and both themes on desktop and phones.
