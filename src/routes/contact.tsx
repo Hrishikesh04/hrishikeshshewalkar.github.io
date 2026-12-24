@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { ArrowRight, Check, FileText, Linkedin, Mail, MessageCircle, MessageSquareText } from "lucide-react";
+import { ArrowRight, Check, FileText, Instagram, Linkedin, Mail, MessageCircle, MessageSquareText } from "lucide-react";
 
 import { PageHero } from "@/components/page-hero";
 import { Button } from "@/components/ui/button";
@@ -46,7 +46,7 @@ function ContactPage() {
                 <a href={contactDetails.linkedin} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-primary hover:underline">View LinkedIn profile <ArrowRight className="size-4" aria-hidden="true" /></a>
               </article>
 
-              <article className="rounded-[1.5rem] border border-border bg-card p-7 shadow-sm sm:col-span-2">
+              <article className="rounded-[1.5rem] border border-border bg-card p-7 shadow-sm">
                 <span className="flex size-12 items-center justify-center rounded-2xl bg-accent text-accent-foreground">
                   <MessageCircle className="size-5" aria-hidden="true" />
                 </span>
@@ -60,6 +60,23 @@ function ContactPage() {
                   className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-primary hover:underline"
                 >
                   {contactDetails.whatsapp} <ArrowRight className="size-4" aria-hidden="true" />
+                </a>
+              </article>
+
+              <article className="rounded-[1.5rem] border border-border bg-card p-7 shadow-sm">
+                <span className="flex size-12 items-center justify-center rounded-2xl bg-accent text-accent-foreground">
+                  <Instagram className="size-5" aria-hidden="true" />
+                </span>
+                <h2 className="mt-7 text-xl font-bold">Instagram</h2>
+                <p className="mt-2 text-sm leading-6 text-muted-foreground">Follow my Instagram profile.</p>
+                <a
+                  href={`https://www.instagram.com/${contactDetails.instagram}/`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="View Hrishikesh Sanjayrao Shewalkar on Instagram"
+                  className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-primary hover:underline"
+                >
+                  @{contactDetails.instagram} <ArrowRight className="size-4" aria-hidden="true" />
                 </a>
               </article>
             </div>

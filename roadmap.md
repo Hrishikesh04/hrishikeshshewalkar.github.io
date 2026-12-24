@@ -57,3 +57,9 @@
 - [x] Generate and inspect a short automation-themed video and preview image.
 - [x] Replace the circuit video and matching section text, preserving click-to-play and GitHub Pages compatibility.
 - [x] Verify playback and prepare updated downloadable media.
+
+# Instagram contact link
+
+- [x] Add an Instagram card to the Contact page using the shared contact details.
+- [x] Verify the link, layout, and both themes on desktop and phones.
+- [ ] Replace the placeholder Instagram username with the real one from the user.
