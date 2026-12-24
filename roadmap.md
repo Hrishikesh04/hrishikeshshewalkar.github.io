@@ -43,6 +43,6 @@
 
 # Home technology video
 
-- [ ] Generate a short generic technology clip and poster.
-- [ ] Add a separate click-to-play video player with pause and fullscreen controls, without changing the existing background.
-- [ ] Verify playback and layout on desktop and phones in both themes.
+- [x] Generate a short generic technology clip and poster.
+- [x] Add a separate click-to-play video player with pause and fullscreen controls, without changing the existing background.
+- [x] Verify playback and layout on desktop and phones in both themes.

@@ -13,7 +13,10 @@ import {
 
 import studioVideo from "@/assets/quality-studio-loop.mp4.asset.json";
 import studioStill from "@/assets/quality-studio-still.webp.asset.json";
+import technologyVideo from "@/assets/technology-circuit.mp4.asset.json";
+import technologyPoster from "@/assets/technology-circuit.webp.asset.json";
 import { EngineeringBackground } from "@/components/engineering-background";
+import { TechnologyVideo } from "@/components/technology-video";
 import { PageCta } from "@/components/page-cta";
 import { QualityJourney } from "@/components/quality-journey";
 import { SectionHeading } from "@/components/section-heading";
@@ -184,6 +187,8 @@ function HomePage() {
           </div>
         </div>
       </section>
+
+      <TechnologyVideo videoUrl={technologyVideo.url} posterUrl={technologyPoster.url} />
 
       <QualityJourney />
 
