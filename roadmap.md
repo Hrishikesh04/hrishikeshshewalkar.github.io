@@ -51,3 +51,9 @@
 
 - [x] Include the technology video and poster as repository files and use the existing site base path.
 - [x] Prepare downloadable media files and verify local playback without Lovable asset addresses.
+
+# Automation video replacement
+
+- [ ] Generate and inspect a short automation-themed video and preview image.
+- [ ] Replace the circuit video and matching section text, preserving click-to-play and GitHub Pages compatibility.
+- [ ] Verify playback and prepare updated downloadable media.
