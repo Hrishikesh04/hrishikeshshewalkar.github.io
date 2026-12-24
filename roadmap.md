@@ -40,3 +40,9 @@
 
 - [x] Add subtle menu highlights, selected-page indicators, and a mobile opening effect.
 - [x] Check desktop, mobile, both themes, keyboard focus, and reduced motion.
+
+# Home technology video
+
+- [ ] Generate a short generic technology clip and poster.
+- [ ] Add a separate click-to-play video player with pause and fullscreen controls, without changing the existing background.
+- [ ] Verify playback and layout on desktop and phones in both themes.
