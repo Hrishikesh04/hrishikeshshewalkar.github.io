@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { Menu, Moon, Sun, X } from "lucide-react";
 import { useState } from "react";
 
+import profilePhoto from "@/assets/hrishikesh-profile.webp.asset.json";
 import { Button } from "@/components/ui/button";
 import { navigation, resumeUrl } from "@/lib/portfolio-data";
 import { cn } from "@/lib/utils";
@@ -45,8 +46,14 @@ export function SiteHeader() {
       </a>
       <div className="mx-auto grid h-20 max-w-[92rem] grid-cols-[minmax(0,1fr)_auto] items-center gap-3 px-4 min-[375px]:px-5 sm:flex sm:justify-between sm:gap-5 sm:px-8">
         <Link to="/" className="group flex min-w-0 items-center gap-2.5 sm:gap-3" aria-label="Hrishikesh Shewalkar, home">
-          <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-primary font-mono text-sm font-semibold tracking-tight text-primary-foreground shadow-float transition-transform group-hover:-rotate-3">
-            HS
+          <span className="flex size-10 shrink-0 overflow-hidden rounded-full bg-primary shadow-float transition-transform group-hover:-rotate-3">
+            <img
+              src={profilePhoto.url}
+              alt="Hrishikesh Shewalkar profile photo"
+              width={40}
+              height={40}
+              className="size-full object-cover"
+            />
           </span>
           <span className="block min-w-0">
             <span className="block whitespace-nowrap text-[11px] font-bold tracking-tight min-[375px]:text-xs sm:text-sm">Hrishikesh Shewalkar</span>
