@@ -253,6 +253,5 @@ export const contactDetails = {
   whatsapp: "+918600753553",
   email: "Shewalkar.akshay123@gmail.com",
   linkedin: "https://www.linkedin.com/in/hrishikesh-sanjayrao-shewalkar-42545286",
-  // Placeholder until the real Instagram username is supplied.
-  instagram: "your-instagram-username",
+  instagram: "opacarophile_04",
 } as const;

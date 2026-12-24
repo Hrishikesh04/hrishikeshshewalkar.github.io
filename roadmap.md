@@ -62,4 +62,4 @@
 
 - [x] Add an Instagram card to the Contact page using the shared contact details.
 - [x] Verify the link, layout, and both themes on desktop and phones.
-- [ ] Replace the placeholder Instagram username with the real one from the user.
+- [x] Replace the placeholder Instagram username with the real one from the user.
