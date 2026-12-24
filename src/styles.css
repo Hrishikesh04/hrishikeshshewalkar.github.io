@@ -54,6 +54,7 @@
 }
 
 :root {
+  color-scheme: light;
   --radius: 0.875rem;
   --background: oklch(0.985 0.006 90);
   --foreground: oklch(0.22 0.035 245);
@@ -74,12 +75,13 @@
   --border: oklch(0.88 0.018 235);
   --input: oklch(0.88 0.018 235);
   --ring: oklch(0.55 0.12 234);
-  --panel: oklch(0.215 0.045 242);
-  --panel-foreground: oklch(0.97 0.012 220);
-  --panel-muted: oklch(0.73 0.04 227);
-  --panel-line: oklch(0.42 0.05 234 / 55%);
-  --signal: oklch(0.78 0.15 177);
-  --signal-foreground: oklch(0.21 0.055 222);
+  --panel: oklch(0.97 0.015 225);
+  --panel-foreground: oklch(0.22 0.035 245);
+  --panel-muted: oklch(0.44 0.04 240);
+  --panel-line: oklch(0.65 0.045 234 / 40%);
+  --signal: oklch(0.43 0.085 177);
+  --signal-foreground: oklch(0.99 0.005 177);
+  --engineering-veil-end: 88%;
   --soft: oklch(0.955 0.022 194);
   --soft-foreground: oklch(0.31 0.07 222);
   --shadow-color: oklch(0.3 0.07 242 / 22%);
@@ -115,6 +117,7 @@
   --panel-line: oklch(0.39 0.045 231 / 60%);
   --signal: oklch(0.79 0.14 177);
   --signal-foreground: oklch(0.17 0.04 222);
+  --engineering-veil-end: 40%;
   --soft: oklch(0.235 0.05 216);
   --soft-foreground: oklch(0.88 0.05 198);
   --shadow-color: oklch(0.05 0.02 244 / 65%);
@@ -173,7 +176,7 @@
 }
 
 @utility engineering-veil {
-  background: linear-gradient(90deg, color-mix(in oklab, var(--panel) 97%, transparent) 0%, color-mix(in oklab, var(--panel) 90%, transparent) 38%, color-mix(in oklab, var(--panel) 40%, transparent) 100%);
+  background: linear-gradient(90deg, color-mix(in oklab, var(--panel) 97%, transparent) 0%, color-mix(in oklab, var(--panel) 90%, transparent) 38%, color-mix(in oklab, var(--panel) var(--engineering-veil-end), transparent) 100%);
 }
 
 @utility blueprint-circuit {
