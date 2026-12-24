@@ -9,8 +9,15 @@ export function SiteFooter() {
         <div className="grid gap-10 md:grid-cols-[1.3fr_0.7fr_1fr]">
           <div>
             <div className="flex items-center gap-3">
-              <span className="flex size-10 items-center justify-center rounded-xl bg-signal font-mono text-sm font-semibold text-signal-foreground">
-                HS
+              <span className="flex size-10 shrink-0 overflow-hidden rounded-full bg-signal">
+                <img
+                  src={`${import.meta.env.BASE_URL}images/profile-photo.jpeg`}
+                  alt="Hrishikesh Shewalkar profile photo"
+                  width={40}
+                  height={40}
+                  loading="lazy"
+                  className="size-full object-cover object-center"
+                />
               </span>
               <p className="font-bold">Hrishikesh Shewalkar</p>
             </div>
