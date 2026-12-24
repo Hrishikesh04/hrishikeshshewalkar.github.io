@@ -4,6 +4,12 @@ const bmwOffice = `${import.meta.env.BASE_URL}images/munich-bmw-dcm-office.jpeg`
 
 export const resumeUrl = `${import.meta.env.BASE_URL}Hrishikesh_Update_Resume.pdf`;
 
+export const aiLearningTopics = [
+  "Prompt engineering",
+  "Self-healing framework for automation",
+  "Hands-on experience with LLM models",
+] as const;
+
 export const certifications = [
   {
     title: "ISTQB Certification",

@@ -1,16 +1,16 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Award, BookOpenCheck, ChartNoAxesCombined, ChartColumnIncreasing, Check, CalendarDays } from "lucide-react";
+import { Award, BookOpenCheck, BrainCircuit, ChartNoAxesCombined, ChartColumnIncreasing, Check, CalendarDays } from "lucide-react";
 
 import { PageCta } from "@/components/page-cta";
 import { PageHero } from "@/components/page-hero";
-import { certifications } from "@/lib/portfolio-data";
+import { aiLearningTopics, certifications } from "@/lib/portfolio-data";
 import { createPortfolioHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/certifications")({
   head: () =>
     createPortfolioHead(
       "Certifications",
-      "Hrishikesh Shewalkar’s ISTQB Certification, valid from 2024, Business Intelligence Analyst course (Udemy Certified, 2020), and Tableau 2020 training for data science.",
+      "Hrishikesh Shewalkar’s ISTQB, business intelligence, Tableau, and AI-related learning, including prompt engineering, self-healing automation frameworks, and hands-on LLM experience.",
     ),
   component: CertificationsPage,
 });
@@ -21,7 +21,7 @@ function CertificationsPage() {
       <PageHero
         eyebrow="Certifications & learning"
         title="Foundational testing knowledge. Continued learning."
-        description="Professional certification in software testing, complemented by business intelligence and hands-on data visualization training."
+        description="Professional certification in software testing, complemented by business intelligence, data visualization, and AI-related courses and certifications."
       />
 
       <section className="mx-auto max-w-6xl px-5 py-16 sm:px-8 lg:py-24">
@@ -57,6 +57,25 @@ function CertificationsPage() {
             );
           })}
         </div>
+        <article className="relative mt-6 overflow-hidden rounded-[1.75rem] border border-panel-line bg-panel p-7 text-panel-foreground shadow-panel sm:p-10">
+          <div className="panel-grid absolute inset-0 opacity-25" aria-hidden="true" />
+          <div className="relative">
+            <span className="flex size-16 items-center justify-center rounded-2xl bg-signal text-signal-foreground shadow-float">
+              <BrainCircuit className="size-8" strokeWidth={1.75} aria-hidden="true" />
+            </span>
+            <p className="eyebrow mt-6 text-signal">Continued learning · Artificial intelligence</p>
+            <h2 className="mt-4 text-2xl font-bold tracking-tight sm:text-3xl">AI-related courses & certifications</h2>
+            <p className="mt-4 text-sm leading-7 text-panel-muted">AI-related learning that complements my quality engineering and automation background.</p>
+            <ul className="mt-6 grid gap-4 lg:grid-cols-3">
+              {aiLearningTopics.map((topic) => (
+                <li key={topic} className="flex items-start gap-3 rounded-xl border border-panel-line bg-card p-5 text-sm font-semibold text-card-foreground">
+                  <Check className="mt-0.5 size-5 shrink-0 text-signal" aria-hidden="true" />
+                  {topic}
+                </li>
+              ))}
+            </ul>
+          </div>
+        </article>
       </section>
 
       <section className="border-y border-border bg-muted/45">

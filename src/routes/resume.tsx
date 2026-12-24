@@ -4,6 +4,7 @@ import { Award, Check, Download, Globe2, Printer } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { CareerHistory } from "@/components/career-history";
 import {
+  aiLearningTopics,
   certifications,
   experienceHighlights,
   resumeUrl,
@@ -319,6 +320,12 @@ function ResumePage() {
                     <span className="block">{certification.date} · {certification.description}</span>
                   </li>
                 ))}
+                <li>
+                  <span className="font-semibold text-foreground">AI-related courses & certifications</span>
+                  <ul className="mt-2 list-disc space-y-1 pl-5">
+                    {aiLearningTopics.map((topic) => <li key={topic}>{topic}</li>)}
+                  </ul>
+                </li>
 
               </ul>
 
