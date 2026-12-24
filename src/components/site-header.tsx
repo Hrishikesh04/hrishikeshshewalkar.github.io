@@ -3,6 +3,7 @@ import { Menu, Moon, Sun, X } from "lucide-react";
 import { useState } from "react";
 
 import { Button } from "@/components/ui/button";
+import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
 import { navigation, resumeUrl } from "@/lib/portfolio-data";
 import { cn } from "@/lib/utils";
 
@@ -58,14 +59,17 @@ export function SiteHeader() {
       <div className="mx-auto grid h-20 max-w-[92rem] grid-cols-[minmax(0,1fr)_auto] items-center gap-3 px-4 min-[375px]:px-5 sm:flex sm:justify-between sm:gap-5 sm:px-8">
 
         {/* Logo and Name */}
-        <Link
-          to="/"
-          className="group flex min-w-0 items-center gap-2.5 sm:gap-3"
-          aria-label="Hrishikesh Shewalkar, home"
-        >
+        <div className="flex min-w-0 items-center gap-2.5 sm:gap-3">
 
           {/* Profile Photo */}
-          <span className="flex size-10 shrink-0 overflow-hidden rounded-full bg-primary shadow-float transition-transform group-hover:-rotate-3">
+          <Dialog>
+            <DialogTrigger asChild>
+              <button
+                type="button"
+                aria-label="Open profile picture"
+                title="View profile picture"
+                className="flex size-10 shrink-0 cursor-pointer overflow-hidden rounded-full bg-primary shadow-float transition-transform hover:-rotate-3 focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+              >
 
             <img
               src={profilePhotoUrl}
@@ -76,10 +80,25 @@ export function SiteHeader() {
               loading="eager"
             />
 
-          </span>
+              </button>
+            </DialogTrigger>
+            <DialogContent className="max-h-[94dvh] w-[calc(100%-2rem)] max-w-2xl overflow-y-auto rounded-2xl border-border bg-card p-4 text-card-foreground sm:p-6">
+              <DialogHeader className="pr-8 text-left">
+                <DialogTitle>Hrishikesh Shewalkar</DialogTitle>
+                <DialogDescription>Profile picture</DialogDescription>
+              </DialogHeader>
+              <div className="flex aspect-[3/4] max-h-[72dvh] items-center justify-center overflow-hidden rounded-xl bg-muted">
+                <img
+                  src={profilePhotoUrl}
+                  alt="Full profile picture of Hrishikesh Shewalkar"
+                  className="size-full object-contain"
+                />
+              </div>
+            </DialogContent>
+          </Dialog>
 
           {/* Name and Designation */}
-          <span className="block min-w-0">
+          <Link to="/" aria-label="Hrishikesh Shewalkar, home" className="block min-w-0">
 
             <span className="block whitespace-nowrap text-[11px] font-bold tracking-tight min-[375px]:text-xs sm:text-sm">
               Hrishikesh Shewalkar
@@ -89,9 +108,9 @@ export function SiteHeader() {
               Quality Engineering
             </span>
 
-          </span>
+          </Link>
 
-        </Link>
+        </div>
 
         {/* Desktop Navigation */}
         <nav
