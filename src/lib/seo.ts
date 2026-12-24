@@ -1,4 +1,4 @@
-export const portfolioBrandTitle = "Hrishikesh Shewalkar | Quality Engineering & Automation";
+export const portfolioBrandTitle = "Hrishikesh Sanjayrao Shewalkar | Quality Engineering & Automation";
 
 export function createPortfolioHead(title: string, description: string) {
   const fullTitle = title ? `${title} | ${portfolioBrandTitle}` : portfolioBrandTitle;

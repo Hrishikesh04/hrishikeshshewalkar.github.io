@@ -12,7 +12,7 @@ export const Route = createFileRoute("/international-experience")({
   head: () =>
     createPortfolioHead(
       "International Experience",
-      "Hrishikesh Shewalkar’s Munich business trip supporting production releases and global collaboration, including visits to BMW Headquarters, BMW Office Munich, Marienplatz, and Salzburg.",
+      "Hrishikesh Sanjayrao Shewalkar’s Munich business trip supporting production releases and global collaboration, including visits to BMW Headquarters, BMW Office Munich, Marienplatz, and Salzburg.",
     ),
   component: InternationalExperiencePage,
 });

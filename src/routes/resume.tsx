@@ -16,7 +16,7 @@ export const Route = createFileRoute("/resume")({
   head: () =>
     createPortfolioHead(
       "Resume",
-      "Print-friendly professional resume for Hrishikesh Shewalkar, Assistant Manager in Test Automation and Quality Engineering with enterprise PLM and production release experience.",
+      "Print-friendly professional resume for Hrishikesh Sanjayrao Shewalkar, Assistant Manager in Test Automation and Quality Engineering with enterprise PLM and production release experience.",
     ),
   component: ResumePage,
 });
@@ -114,7 +114,7 @@ function ResumePage() {
               </p>
 
               <h2 className="mt-4 text-4xl font-extrabold tracking-[-0.045em]">
-                Hrishikesh Shewalkar
+                Hrishikesh Sanjayrao Shewalkar
               </h2>
 
               <p className="mt-3 text-base font-bold">

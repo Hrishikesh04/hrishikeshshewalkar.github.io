@@ -73,7 +73,7 @@ export function SiteHeader() {
 
             <img
               src={profilePhotoUrl}
-              alt="Hrishikesh Shewalkar profile photo"
+              alt="Hrishikesh Sanjayrao Shewalkar profile photo"
               width={40}
               height={40}
               className="size-full object-cover object-center"
@@ -84,13 +84,13 @@ export function SiteHeader() {
             </DialogTrigger>
             <DialogContent className="max-h-[94dvh] w-[calc(100%-2rem)] max-w-2xl overflow-y-auto rounded-2xl border-border bg-card p-4 text-card-foreground sm:p-6">
               <DialogHeader className="pr-8 text-left">
-                <DialogTitle>Hrishikesh Shewalkar</DialogTitle>
+                <DialogTitle>Hrishikesh Sanjayrao Shewalkar</DialogTitle>
                 <DialogDescription>Profile picture</DialogDescription>
               </DialogHeader>
               <div className="flex aspect-[3/4] max-h-[72dvh] items-center justify-center overflow-hidden rounded-xl bg-muted">
                 <img
                   src={profilePhotoUrl}
-                  alt="Full profile picture of Hrishikesh Shewalkar"
+                  alt="Full profile picture of Hrishikesh Sanjayrao Shewalkar"
                   className="size-full object-contain"
                 />
               </div>
@@ -98,10 +98,10 @@ export function SiteHeader() {
           </Dialog>
 
           {/* Name and Designation */}
-          <Link to="/" aria-label="Hrishikesh Shewalkar, home" className="block min-w-0">
+          <Link to="/" aria-label="Hrishikesh Sanjayrao Shewalkar, home" className="block min-w-0">
 
-            <span className="block whitespace-nowrap text-[11px] font-bold tracking-tight min-[375px]:text-xs sm:text-sm">
-              Hrishikesh Shewalkar
+            <span className="block text-[11px] font-bold leading-tight tracking-tight min-[375px]:text-xs sm:text-sm">
+              Hrishikesh Sanjayrao Shewalkar
             </span>
 
             <span className="mt-0.5 block whitespace-nowrap text-[8px] font-semibold uppercase tracking-[0.08em] text-muted-foreground min-[375px]:text-[9px] sm:text-[10px] sm:tracking-[0.13em]">

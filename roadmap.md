@@ -30,3 +30,8 @@
 - [x] Generate and optimize a silent engineering-themed background scene and still fallback.
 - [x] Add it to the home page with a pause control and reduced-motion support.
 - [x] Verify playback, fallback, readability, and mobile layout.
+
+# Full name update
+
+- [x] Update the public name in website text, metadata, accessibility labels, and supporting references.
+- [x] Verify all pages and header spacing on desktop and phones.

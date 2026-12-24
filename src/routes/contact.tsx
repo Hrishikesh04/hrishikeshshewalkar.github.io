@@ -10,7 +10,7 @@ export const Route = createFileRoute("/contact")({
   head: () =>
     createPortfolioHead(
       "Contact",
-      "Contact Hrishikesh Shewalkar about test automation, quality engineering, release validation, smoke testing, and enterprise PLM opportunities.",
+      "Contact Hrishikesh Sanjayrao Shewalkar about test automation, quality engineering, release validation, smoke testing, and enterprise PLM opportunities.",
     ),
   component: ContactPage,
 });
@@ -56,7 +56,7 @@ function ContactPage() {
                   href={`https://wa.me/${contactDetails.whatsapp.replace("+", "")}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Chat with Hrishikesh Shewalkar on WhatsApp"
+                  aria-label="Chat with Hrishikesh Sanjayrao Shewalkar on WhatsApp"
                   className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-primary hover:underline"
                 >
                   {contactDetails.whatsapp} <ArrowRight className="size-4" aria-hidden="true" />

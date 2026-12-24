@@ -91,9 +91,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { title: portfolioBrandTitle },
       {
         name: "description",
-        content: "Professional portfolio of Hrishikesh Shewalkar, Assistant Manager in Test Automation and Quality Engineering.",
+        content: "Professional portfolio of Hrishikesh Sanjayrao Shewalkar, Assistant Manager in Test Automation and Quality Engineering.",
       },
-      { name: "author", content: "Hrishikesh Shewalkar" },
+      { name: "author", content: "Hrishikesh Sanjayrao Shewalkar" },
       { property: "og:title", content: portfolioBrandTitle },
       { property: "og:site_name", content: portfolioBrandTitle },
       {

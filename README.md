@@ -1,6 +1,6 @@
 # Hrishikesh Quality Showcase
 
-Create a professional personal portfolio website for Hrishikesh Shewalkar, an Assistant Manager working in Test Automation and Quality Engineering.
+Create a professional personal portfolio website for Hrishikesh Sanjayrao Shewalkar, an Assistant Manager working in Test Automation and Quality Engineering.
 
 The website should accurately represent my experience and avoid adding any technologies, projects, certifications, or job titles that are not explicitly mentioned below.
 

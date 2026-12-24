@@ -12,14 +12,14 @@ export function SiteFooter() {
               <span className="flex size-10 shrink-0 overflow-hidden rounded-full bg-signal">
                 <img
                   src={`${import.meta.env.BASE_URL}images/profile-photo.jpeg`}
-                  alt="Hrishikesh Shewalkar profile photo"
+                  alt="Hrishikesh Sanjayrao Shewalkar profile photo"
                   width={40}
                   height={40}
                   loading="lazy"
                   className="size-full object-cover object-center"
                 />
               </span>
-              <p className="font-bold">Hrishikesh Shewalkar</p>
+              <p className="font-bold">Hrishikesh Sanjayrao Shewalkar</p>
             </div>
             <p className="mt-5 max-w-sm text-sm leading-7 text-panel-muted">
               Assistant Manager focused on test automation, quality engineering, and confident enterprise releases.
@@ -50,7 +50,7 @@ export function SiteFooter() {
           </div>
         </div>
         <div className="mt-12 flex flex-col gap-3 border-t border-panel-line pt-6 text-xs text-panel-muted sm:flex-row sm:items-center sm:justify-between">
-          <p>© 2026 Hrishikesh Shewalkar. All rights reserved.</p>
+          <p>© 2026 Hrishikesh Sanjayrao Shewalkar. All rights reserved.</p>
           <p className="font-mono uppercase tracking-wider">Test Automation · Quality Engineering · PLM</p>
         </div>
       </div>

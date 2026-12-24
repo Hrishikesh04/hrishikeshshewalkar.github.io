@@ -25,7 +25,7 @@ export const Route = createFileRoute("/")({
   head: () =>
     createPortfolioHead(
       "",
-      "Portfolio of Hrishikesh Shewalkar, Assistant Manager specializing in test automation, release validation, smoke testing, and enterprise PLM quality assurance.",
+      "Portfolio of Hrishikesh Sanjayrao Shewalkar, Assistant Manager specializing in test automation, release validation, smoke testing, and enterprise PLM quality assurance.",
     ),
   component: HomePage,
 });
@@ -124,7 +124,7 @@ function HomePage() {
               Quality, engineered for <span className="text-signal">every release.</span>
             </h1>
             <p className="mt-7 max-w-xl text-lg leading-8 text-panel-muted">
-              I’m <strong className="font-bold text-panel-foreground">Hrishikesh Shewalkar</strong>, focused on test automation, release validation, smoke testing, and quality assurance for enterprise PLM applications.
+              I’m <strong className="font-bold text-panel-foreground">Hrishikesh Sanjayrao Shewalkar</strong>, focused on test automation, release validation, smoke testing, and quality assurance for enterprise PLM applications.
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
               <Button asChild variant="signal" size="lg">

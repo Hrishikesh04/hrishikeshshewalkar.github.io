@@ -10,7 +10,7 @@ export const Route = createFileRoute("/about")({
   head: () =>
     createPortfolioHead(
       "About",
-      "Learn about Hrishikesh Shewalkar’s quality engineering approach across test automation, release validation, smoke testing, and enterprise PLM applications.",
+      "Learn about Hrishikesh Sanjayrao Shewalkar’s quality engineering approach across test automation, release validation, smoke testing, and enterprise PLM applications.",
     ),
   component: AboutPage,
 });

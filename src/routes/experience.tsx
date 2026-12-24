@@ -13,7 +13,7 @@ export const Route = createFileRoute("/experience")({
   head: () =>
     createPortfolioHead(
       "Professional Experience",
-      "Hrishikesh Shewalkar’s career history at BMW TechWorks India, Dassault Systèmes, Nucleon AI, HDFC Bank, and Tata Consultancy Services, with roles, dates, and responsibilities.",
+      "Hrishikesh Sanjayrao Shewalkar’s career history at BMW TechWorks India, Dassault Systèmes, Nucleon AI, HDFC Bank, and Tata Consultancy Services, with roles, dates, and responsibilities.",
     ),
   component: ExperiencePage,
 });

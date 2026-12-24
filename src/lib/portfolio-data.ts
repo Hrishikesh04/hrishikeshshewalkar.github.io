@@ -236,7 +236,7 @@ export const internationalPhotos = [
     location: "Munich, Germany",
     caption:
       "A visit to Marienplatz, one of Munich’s famous spots.",
-    alt: "Hrishikesh at Marienplatz in front of Munich’s historic architecture",
+    alt: "Hrishikesh Sanjayrao Shewalkar at Marienplatz in front of Munich’s historic architecture",
     src: marienplatz,
   },
   {
@@ -244,7 +244,7 @@ export const internationalPhotos = [
     location: "Munich, Germany",
     caption:
       "In front of the BMW DCM office during my Munich trip.",
-    alt: "Hrishikesh standing in front of the BMW DCM office",
+    alt: "Hrishikesh Sanjayrao Shewalkar standing in front of the BMW DCM office",
     src: bmwOffice,
   },
 ] as const;

@@ -10,7 +10,7 @@ export const Route = createFileRoute("/certifications")({
   head: () =>
     createPortfolioHead(
       "Certifications",
-      "Hrishikesh Shewalkar’s ISTQB, business intelligence, Tableau, and AI-related learning, including prompt engineering, self-healing automation frameworks, and hands-on LLM experience.",
+      "Hrishikesh Sanjayrao Shewalkar’s ISTQB, business intelligence, Tableau, and AI-related learning, including prompt engineering, self-healing automation frameworks, and hands-on LLM experience.",
     ),
   component: CertificationsPage,
 });

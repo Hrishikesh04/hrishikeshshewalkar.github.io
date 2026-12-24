@@ -11,7 +11,7 @@ export const Route = createFileRoute("/skills")({
   head: () =>
     createPortfolioHead(
       "Skills & Expertise",
-      "Explore Hrishikesh Shewalkar’s expertise in test automation, UFT, CATIA V5 and 3DEXPERIENCE testing, release validation, smoke testing, and coordination.",
+      "Explore Hrishikesh Sanjayrao Shewalkar’s expertise in test automation, UFT, CATIA V5 and 3DEXPERIENCE testing, release validation, smoke testing, and coordination.",
     ),
   component: SkillsPage,
 });
