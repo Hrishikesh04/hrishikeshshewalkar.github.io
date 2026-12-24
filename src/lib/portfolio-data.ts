@@ -4,6 +4,27 @@ const bmwOffice = `${import.meta.env.BASE_URL}images/munich-bmw-dcm-office.jpeg`
 
 export const resumeUrl = `${import.meta.env.BASE_URL}Hrishikesh_Update_Resume.pdf`;
 
+export const certifications = [
+  {
+    title: "ISTQB Certification",
+    category: "Software testing",
+    date: "Valid from 2024",
+    description: "Professional certification in software testing.",
+  },
+  {
+    title: "Business Intelligence Analyst course",
+    category: "Business intelligence",
+    date: "2020",
+    description: "Udemy Certified",
+  },
+  {
+    title: "Tableau 2020",
+    category: "Data visualization",
+    date: "2020",
+    description: "Hands-on training on Tableau for data science.",
+  },
+] as const;
+
 export const navigation = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },

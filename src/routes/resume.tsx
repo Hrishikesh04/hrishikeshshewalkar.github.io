@@ -4,6 +4,7 @@ import { Award, Check, Download, Globe2, Printer } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { CareerHistory } from "@/components/career-history";
 import {
+  certifications,
   experienceHighlights,
   resumeUrl,
   skillGroups,
@@ -312,13 +313,12 @@ function ResumePage() {
 
               <ul className="mt-4 space-y-3 text-sm leading-6 text-muted-foreground">
 
-                <li>
-                  ISTQB Certified Tester
-                </li>
-
-                <li>
-                  AI-related courses and certifications
-                </li>
+                {certifications.map((certification) => (
+                  <li key={certification.title}>
+                    <span className="font-semibold text-foreground">{certification.title}</span>
+                    <span className="block">{certification.date} · {certification.description}</span>
+                  </li>
+                ))}
 
               </ul>
 

@@ -1,15 +1,16 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Award, BookOpenCheck, BrainCircuit, Check } from "lucide-react";
+import { Award, BookOpenCheck, ChartNoAxesCombined, ChartColumnIncreasing, Check, CalendarDays } from "lucide-react";
 
 import { PageCta } from "@/components/page-cta";
 import { PageHero } from "@/components/page-hero";
+import { certifications } from "@/lib/portfolio-data";
 import { createPortfolioHead } from "@/lib/seo";
 
 export const Route = createFileRoute("/certifications")({
   head: () =>
     createPortfolioHead(
       "Certifications",
-      "Certifications and continued learning for Hrishikesh Shewalkar, including ISTQB Certified Tester and AI-related courses and certifications.",
+      "Hrishikesh Shewalkar’s ISTQB Certification, valid from 2024, Business Intelligence Analyst course (Udemy Certified, 2020), and Tableau 2020 training for data science.",
     ),
   component: CertificationsPage,
 });
@@ -20,54 +21,41 @@ function CertificationsPage() {
       <PageHero
         eyebrow="Certifications & learning"
         title="Foundational testing knowledge. Continued learning."
-        description="Professional certification in software testing alongside AI-related courses and certifications that support an ongoing learning mindset."
+        description="Professional certification in software testing, complemented by business intelligence and hands-on data visualization training."
       />
 
       <section className="mx-auto max-w-6xl px-5 py-16 sm:px-8 lg:py-24">
-        <div className="grid gap-6 lg:grid-cols-2">
-          <article className="relative overflow-hidden rounded-[1.75rem] border border-border bg-card p-8 shadow-sm sm:p-10">
-            <div className="absolute right-0 top-0 size-40 rounded-bl-full bg-accent/50" aria-hidden="true" />
-            <div className="relative">
-              <div className="flex items-start justify-between gap-5">
-                <span className="flex size-14 items-center justify-center rounded-2xl bg-primary text-primary-foreground shadow-float">
-                  <Award className="size-6" aria-hidden="true" />
-                </span>
-                <span className="rounded-full bg-soft px-3 py-1.5 font-mono text-[10px] font-semibold uppercase tracking-wider text-soft-foreground">Certified</span>
-              </div>
-              <p className="eyebrow mt-8 text-primary">Testing certification</p>
-              <h2 className="mt-4 text-3xl font-bold tracking-[-0.035em]">ISTQB Certified Tester</h2>
-              <p className="mt-5 text-sm leading-7 text-muted-foreground">
-                Professional certification supporting a strong foundation in software testing principles and quality engineering practice.
-              </p>
-              <div className="mt-8 rounded-xl border border-dashed border-border bg-muted/35 p-4">
-                <p className="text-xs leading-6 text-muted-foreground">
-                  <span className="font-bold text-foreground">Details placeholder:</span> Certification level, issuing body, and year can be added here.
-                </p>
-              </div>
-            </div>
-          </article>
+        <div className="grid gap-6 lg:grid-cols-3">
+          {certifications.map((certification) => {
+            const Icon = certification.category === "Software testing"
+              ? Award
+              : certification.category === "Business intelligence"
+                ? ChartNoAxesCombined
+                : ChartColumnIncreasing;
+            const iconColors = certification.category === "Software testing"
+              ? "bg-primary text-primary-foreground"
+              : certification.category === "Business intelligence"
+                ? "bg-signal text-signal-foreground"
+                : "bg-accent text-accent-foreground";
 
-          <article className="relative overflow-hidden rounded-[1.75rem] border border-panel-line bg-panel p-8 text-panel-foreground shadow-panel sm:p-10">
-            <div className="panel-grid absolute inset-0 opacity-25" aria-hidden="true" />
-            <div className="relative">
-              <div className="flex items-start justify-between gap-5">
-                <span className="flex size-14 items-center justify-center rounded-2xl bg-signal text-signal-foreground shadow-float">
-                  <BrainCircuit className="size-6" aria-hidden="true" />
-                </span>
-                <span className="rounded-full border border-panel-line px-3 py-1.5 font-mono text-[10px] font-semibold uppercase tracking-wider text-panel-muted">Continued learning</span>
-              </div>
-              <p className="eyebrow mt-8 text-signal">Emerging technology</p>
-              <h2 className="mt-4 text-3xl font-bold tracking-[-0.035em]">AI-related courses & certifications</h2>
-              <p className="mt-5 text-sm leading-7 text-panel-muted">
-                Additional learning through AI-related courses and certifications, complementing my professional quality engineering background.
-              </p>
-              <div className="mt-8 rounded-xl border border-dashed border-panel-line bg-panel-line/10 p-4">
-                <p className="text-xs leading-6 text-panel-muted">
-                  <span className="font-bold text-panel-foreground">Details placeholder:</span> Course names, providers, and completion details can be added here.
-                </p>
-              </div>
-            </div>
-          </article>
+            return (
+              <article key={certification.title} className="relative flex flex-col overflow-hidden rounded-[1.75rem] border border-border bg-card p-7 shadow-sm sm:p-8">
+                <div className="absolute right-0 top-0 size-32 rounded-bl-full bg-accent/40" aria-hidden="true" />
+                <div className="relative flex flex-1 flex-col">
+                  <span className={`flex size-16 items-center justify-center rounded-2xl shadow-float ${iconColors}`}>
+                    <Icon className="size-8" strokeWidth={1.75} aria-hidden="true" />
+                  </span>
+                  <p className="eyebrow mt-8 text-primary">{certification.category}</p>
+                  <h2 className="mt-4 text-2xl font-bold tracking-[-0.035em]">{certification.title}</h2>
+                  <p className="mb-8 mt-5 text-sm leading-7 text-muted-foreground">{certification.description}</p>
+                  <div className="mt-auto flex items-center gap-2 rounded-xl border border-border bg-muted/35 p-4 text-sm font-semibold">
+                    <CalendarDays className="size-4 shrink-0 text-primary" aria-hidden="true" />
+                    {certification.date}
+                  </div>
+                </div>
+              </article>
+            );
+          })}
         </div>
       </section>
 
