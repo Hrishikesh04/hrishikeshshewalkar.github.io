@@ -54,6 +54,6 @@
 
 # Automation video replacement
 
-- [ ] Generate and inspect a short automation-themed video and preview image.
-- [ ] Replace the circuit video and matching section text, preserving click-to-play and GitHub Pages compatibility.
-- [ ] Verify playback and prepare updated downloadable media.
+- [x] Generate and inspect a short automation-themed video and preview image.
+- [x] Replace the circuit video and matching section text, preserving click-to-play and GitHub Pages compatibility.
+- [x] Verify playback and prepare updated downloadable media.

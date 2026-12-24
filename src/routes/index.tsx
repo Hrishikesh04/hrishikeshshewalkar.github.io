@@ -187,8 +187,8 @@ function HomePage() {
       </section>
 
       <TechnologyVideo
-        videoUrl={`${import.meta.env.BASE_URL}videos/technology-circuit.mp4`}
-        posterUrl={`${import.meta.env.BASE_URL}videos/technology-circuit.webp`}
+        videoUrl={`${import.meta.env.BASE_URL}videos/automation-showcase.mp4`}
+        posterUrl={`${import.meta.env.BASE_URL}videos/automation-showcase.webp`}
       />
 
       <QualityJourney />
