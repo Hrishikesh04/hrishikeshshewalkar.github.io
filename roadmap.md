@@ -46,3 +46,8 @@
 - [x] Generate a short generic technology clip and poster.
 - [x] Add a separate click-to-play video player with pause and fullscreen controls, without changing the existing background.
 - [x] Verify playback and layout on desktop and phones in both themes.
+
+# GitHub Pages technology video
+
+- [x] Include the technology video and poster as repository files and use the existing site base path.
+- [x] Prepare downloadable media files and verify local playback without Lovable asset addresses.
